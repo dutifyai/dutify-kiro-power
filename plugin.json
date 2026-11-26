@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dutify",
+  "version": "1.0.0",
+  "description": "Work with Dutify from Kiro: tasks and sprints, wiki pages, feature requests and bugs, and meeting calls with transcripts and summaries.",
+  "author": {
+    "name": "Dutify",
+    "email": "info@dutify.ai",
+    "url": "https://dutify.ai"
+  },
+  "homepage": "https://dutify.ai",
+  "repository": "https://github.com/dutifyai/dutify-kiro-power",
+  "license": "MIT",
+  "keywords": [
+    "dutify",
+    "dutify tasks",
+    "dutify wiki",
+    "dutify sprint",
+    "codexum",
+    "roadmarq",
+    "feature requests",
+    "bug reports",
+    "call transcripts",
+    "meeting summaries"
+  ]
+}
