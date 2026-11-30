@@ -3,7 +3,7 @@
   "mcpServers": {
     "dutify": {
       "type": "streamable-http",
-      "url": "https://mcp.dutify.ai/mcp",
+      "url": "https://mcp.dutify.ai",
       "headers": {
         "x-api-key": "${DUTIFY_API_KEY}"
       }

@@ -1,7 +1,7 @@
 # Dutify power for Kiro
 
 Connects Kiro to your Dutify workspace through the hosted Dutify MCP server at
-https://mcp.dutify.ai/mcp. One connection covers Dutify Cloud (projects),
+https://mcp.dutify.ai. One connection covers Dutify Cloud (projects),
 Codexum (docs), Roadmarq (feature requests and bugs) and Dutify Hub (meetings).
 
 ## What you can do
